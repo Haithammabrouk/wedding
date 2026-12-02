@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:title" content="Haitham &amp; Nourhan — دعوة زفاف">
+<meta property="og:description" content="السبت ٢٦ ديسمبر ٢٠٢٦ · الساعة ٧ مساءً · قاعة ليلتي – نادي الطيران">
+<title>Haitham &amp; Nourhan</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap">
+<style>
+/* Layout: one narrow centered column of "paper" sections, opened from a sealed envelope cover */
+:root{
+  --paper:#FBF8F2; --card:#FFFFFF; --ink:#2F2A24; --soft:#6E6458;
+  --gold:#A8854A; --gold-soft:#E4D5B5; --sage:#5E7058; --seal:#8E3B3B;
+  --script:'Pinyon Script','Snell Roundhand',cursive;
+  --ruqaa:'Aref Ruqaa','Amiri',serif;
+  --body:'IBM Plex Sans Arabic',Tahoma,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.7;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body.locked{overflow:hidden}
+.wrap{max-width:560px;margin:0 auto;padding-block:48px 64px;display:flex;flex-direction:column;gap:28px}
+.en{font-family:var(--script);direction:ltr;unicode-bidi:isolate}
+
+/* envelope cover */
+#cover{position:fixed;inset:0;z-index:20;background:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;
+  padding:calc(24px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
+  transition:opacity .9s ease .7s,visibility 0s linear 1.6s}
+#cover.open{opacity:0;visibility:hidden}
+.cover-names{font-family:var(--script);font-size:clamp(40px,11vw,58px);color:var(--gold);direction:ltr;line-height:1.1;text-align:center}
+.env{position:relative;width:min(340px,86vw);aspect-ratio:3/2;max-width:100%;cursor:pointer;border:0;padding:0;background:none;perspective:900px}
+.env:focus-visible{outline:2px solid var(--gold);outline-offset:8px;border-radius:6px}
+.env-body{position:absolute;inset:0;background:#F1E7D4;border-radius:6px;box-shadow:0 18px 40px rgba(94,72,40,.18);overflow:hidden}
+.env-body::before,.env-body::after{content:"";position:absolute;bottom:0;width:0;height:0;border-bottom:solid #EADDC4}
+.env-body::before{left:0;border-left:solid transparent;border-width:0 0 calc(min(340px,86vw)/3) calc(min(340px,86vw)/2)}
+.env-body::after{right:0;border-right:solid transparent;border-width:0 calc(min(340px,86vw)/2) calc(min(340px,86vw)/3) 0}
+.flap{position:absolute;top:0;left:0;right:0;height:62%;background:#E8D9BD;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s ease;z-index:2}
+#cover.open .flap{transform:rotateX(180deg)}
+.seal{position:absolute;z-index:3;left:50%;top:62%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#A9504F,var(--seal));
+  box-shadow:0 3px 8px rgba(0,0,0,.25),inset 0 0 0 5px rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;
+  font-family:var(--script);font-size:30px;color:#F6E7D2;direction:ltr;transition:opacity .4s}
+#cover.open .seal{opacity:0}
+.tap{font-size:16px;color:var(--soft);letter-spacing:.02em}
+.tap span{display:inline-block;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.4}}
+
+/* sections */
+.panel{background:var(--card);border:1px solid var(--gold-soft);border-radius:4px;padding:44px clamp(20px,6vw,48px);text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px}
+.bism{font-family:var(--ruqaa);font-size:clamp(28px,7vw,38px);font-weight:700;color:var(--gold);margin:0}
+.verse{font-size:15px;color:var(--soft);max-width:34ch;margin:0;line-height:2}
+.lead{margin:0;font-size:19px;color:var(--soft)}
+.names{margin:0;display:flex;flex-direction:column;align-items:center;font-weight:400;line-height:1.05}
+.names .n{font-family:var(--script);font-size:clamp(70px,20vw,104px);color:var(--ink);direction:ltr}
+.names .amp{font-family:var(--script);font-size:clamp(36px,10vw,52px);color:var(--gold);direction:ltr}
+.rule{display:block;width:120px;height:14px}
+h2{font-family:var(--ruqaa);font-weight:700;font-size:32px;margin:0;color:var(--ink)}
+.details{width:100%;display:flex;flex-direction:column;gap:0}
+.row{display:flex;flex-direction:column;gap:2px;padding:18px 0;border-top:1px solid var(--gold-soft)}
+.row:first-child{border-top:0}
+.label{font-size:14px;font-weight:600;color:var(--gold);letter-spacing:.02em}
+.val{font-size:22px;font-weight:600;margin:0}
+.sub{font-size:15px;color:var(--soft);margin:0;line-height:1.8}
+.btn{display:inline-flex;align-items:center;gap:10px;margin-top:10px;padding:12px 22px;border-radius:999px;background:var(--sage);color:#fff;text-decoration:none;font-weight:500;font-size:16px}
+.btn:hover{background:#4C5C47}
+.btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;width:100%;direction:rtl}
+.unit{border:1px solid var(--gold-soft);border-radius:4px;padding:14px 4px;display:flex;flex-direction:column;align-items:center}
+.unit b{font-size:clamp(26px,8vw,36px);font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.2}
+.unit span{font-size:13px;color:var(--soft)}
+.closing{font-family:var(--ruqaa);font-size:30px;color:var(--gold);margin:0}
+.sign{font-family:var(--script);font-size:40px;direction:ltr;margin:0;color:var(--ink)}
+
+/* reveal after opening */
+.wrap>*{transition:opacity .8s ease,transform .8s ease}
+body.locked .wrap>*{opacity:0;transform:translateY(14px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+
+<div id="cover" role="dialog" aria-label="دعوة زفاف Haitham و Nourhan">
+  <p class="cover-names">Haitham &amp; Nourhan</p>
+  <button class="env" id="openBtn" aria-label="افتح الدعوة">
+    <span class="env-body"></span>
+    <span class="flap"></span>
+    <span class="seal">H&amp;N</span>
+  </button>
+  <p class="tap"><span>اضغط لفتح الدعوة</span></p>
+</div>
+
+<main class="wrap" dir="rtl">
+  <section class="panel">
+    <p class="bism">بسم الله الرحمن الرحيم</p>
+    <p class="verse">﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ﴾</p>
+    <svg class="rule" viewBox="0 0 120 14" aria-hidden="true"><path d="M0 7H48M72 7H120" stroke="#A8854A" stroke-width="1"/><path d="M60 1l6 6-6 6-6-6z" fill="#A8854A"/></svg>
+    <p class="lead">نتشرف بدعوتكم لحضور حفل زفاف</p>
+    <h1 class="names"><span class="n">Haitham</span><span class="amp">&amp;</span><span class="n">Nourhan</span></h1>
+  </section>
+
+  <section class="panel">
+    <h2>تفاصيل الحفل</h2>
+    <div class="details">
+      <div class="row"><span class="label">اليوم والتاريخ</span><p class="val">السبت ٢٦ ديسمبر ٢٠٢٦</p></div>
+      <div class="row"><span class="label">الموعد</span><p class="val">الساعة ٧ مساءً</p></div>
+      <div class="row"><span class="label">المكان</span><p class="val">قاعة ليلتي</p>
+        <p class="sub">مجمع قاعات حفلات نادي الطيران<br>شارع ولي الدين يكن – متفرع من شارع فريد سميكة<br>ميدان الحجاز – مصر الجديدة</p>
+      </div>
+    </div>
+    <a class="btn" href="https://www.google.com/maps?q=30.108219146728516,31.346757888793945&z=17" target="_blank" rel="noopener">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+      افتح الموقع على خرائط جوجل
+    </a>
+  </section>
+
+  <section class="panel">
+    <h2>باقي على الفرح</h2>
+    <div class="count" id="count" aria-live="polite">
+      <div class="unit"><b id="d">٠</b><span>يوم</span></div>
+      <div class="unit"><b id="h">٠</b><span>ساعة</span></div>
+      <div class="unit"><b id="m">٠</b><span>دقيقة</span></div>
+      <div class="unit"><b id="s">٠</b><span>ثانية</span></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <p class="closing">وبحضوركم تكتمل فرحتنا</p>
+    <p class="sub">مستنيينكم تشاركونا أحلى يوم في حياتنا</p>
+    <p class="sign">Haitham &amp; Nourhan</p>
+  </section>
+</main>
+
+<script>
+(function(){
+  var cover=document.getElementById('cover');
+  document.body.classList.add('locked');
+  document.getElementById('openBtn').addEventListener('click',function(){
+    cover.classList.add('open');
+    setTimeout(function(){document.body.classList.remove('locked');},900);
+  });
+  // Saturday 26 Dec 2026, 7:00 PM Cairo (UTC+2)
+  var target=Date.UTC(2026,11,26,17,0,0);
+  var ar=function(n){return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];});};
+  function tick(){
+    var t=Math.max(0,target-Date.now());
+    var d=Math.floor(t/864e5),h=Math.floor(t/36e5)%24,m=Math.floor(t/6e4)%60,s=Math.floor(t/1e3)%60;
+    document.getElementById('d').textContent=ar(d);
+    document.getElementById('h').textContent=ar(h);
+    document.getElementById('m').textContent=ar(m);
+    document.getElementById('s').textContent=ar(s);
+  }
+  tick(); setInterval(tick,1000);
+})();
+</script>
+
+</body>
+</html>
